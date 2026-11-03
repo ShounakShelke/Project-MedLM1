@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏥 MedLMP-2
+# 🏥 LLM-MedLM1 (A Medical Queries KG based Model)
 
 ### *Compact, Knowledge-Grounded Medical Language Model with Hybrid Vector RAG, Structured Knowledge Graphs, and Clinical Safety Orchestration*
 
@@ -13,9 +13,9 @@
 
 ---
 
-**MedLMP-2** is the next-generation evolution of the MedLMP clinical intelligence ecosystem — an end-to-end, domain-specialized medical AI system engineered for **consumer edge deployment**. It combines a compact instruction-tuned LLM, hybrid dual-retrieval (Vector RAG + Knowledge Graph), deterministic clinical safety enforcement, and multi-modal diagnostic interoperability — all running **100% offline** on Apple Silicon hardware.
+**MedLM1** is the next-generation evolution of the MedLMP clinical intelligence ecosystem — an end-to-end, domain-specialized medical AI system engineered for **consumer edge deployment**. It combines a compact instruction-tuned LLM, hybrid dual-retrieval (Vector RAG + Knowledge Graph), deterministic clinical safety enforcement, and multi-modal diagnostic interoperability — all running **100% offline** on Apple Silicon hardware.
 
-> **⚠️ Research Prototype Disclaimer:** MedLMP-2 is an academic research prototype and clinical decision-support study. It is **not** a certified medical device. All outputs are probabilistic estimates and must not substitute licensed clinical judgment.
+> **⚠️ Research Prototype Disclaimer:** MedLM1 is an academic research prototype and clinical decision-support study. It is **not** a certified medical device. All outputs are probabilistic estimates and must not substitute licensed clinical judgment.
 
 </div>
 
@@ -28,7 +28,7 @@
 - [Knowledge Graph Ontological Schema](#-knowledge-graph-ontological-schema)
 - [Transformer Architecture & Attention Mechanism](#-transformer-architecture--attention-mechanism)
 - [Technical Subsystem Breakdown](#-technical-subsystem-breakdown)
-- [MedLMP-1 → MedLMP-2 Evolution](#-medlmp-1--medlmp-2-evolution)
+- [MedLMP-1 → MedLM1 Evolution](#-medlmp-1--MedLM1-evolution)
 - [Model Selection & Licensing Matrix](#-model-selection--licensing-matrix)
 - [8-Day Sprint Roadmap](#-8-day-sprint-roadmap)
 - [Development Notebook Pipeline](#-development-notebook-pipeline)
@@ -46,7 +46,7 @@
 
 ## 🏛️ Core Architectural Pillars
 
-MedLMP-2 is designed around **four fundamental engineering pillars** that distinguish it from generic medical chatbot wrappers:
+MedLM1 is designed around **four fundamental engineering pillars** that distinguish it from generic medical chatbot wrappers:
 
 | Pillar | Capability | Technical Implementation |
 |--------|-----------|--------------------------|
@@ -62,7 +62,7 @@ MedLMP-2 is designed around **four fundamental engineering pillars** that distin
 
 ## 🏗️ System Architecture
 
-The full-stack MedLMP-2 system enforces **strict decoupling** between linguistic reasoning, empirical evidence retrieval, relational ontological verification, and clinical safety enforcement.
+The full-stack MedLM1 system enforces **strict decoupling** between linguistic reasoning, empirical evidence retrieval, relational ontological verification, and clinical safety enforcement.
 
 ```mermaid
 flowchart TD
@@ -122,7 +122,7 @@ flowchart TD
     SafetyGate --> Frontend
 ```
 
-> **Figure 1:** Full-stack architectural topology of MedLMP-2 demonstrating decoupling between the generative LLM, external retrieval engines (Vector + Graph), legacy diagnostic pipelines, and independent safety validation.
+> **Figure 1:** Full-stack architectural topology of MedLM1 demonstrating decoupling between the generative LLM, external retrieval engines (Vector + Graph), legacy diagnostic pipelines, and independent safety validation.
 
 ---
 
@@ -151,13 +151,13 @@ graph LR
 > **Figure 2:** Formal schema of the Medical Knowledge Graph illustrating clinical relationships and constraints queried deterministically via parameterized Cypher interfaces.
 
 > [!CAUTION]
-> **Graph Execution Security Rule:** The LLM is **never** allowed to generate and execute arbitrary Cypher queries. MedLMP-2 implements strictly parameterized, read-only graph access functions (e.g., `get_contraindications(drug_name)`) to prevent query injection and non-deterministic traversals.
+> **Graph Execution Security Rule:** The LLM is **never** allowed to generate and execute arbitrary Cypher queries. MedLM1 implements strictly parameterized, read-only graph access functions (e.g., `get_contraindications(drug_name)`) to prevent query injection and non-deterministic traversals.
 
 ---
 
 ## 🧬 Transformer Architecture & Attention Mechanism
 
-MedLMP-2's core generative model is built on the **Qwen3 decoder-only Transformer architecture** featuring SwiGLU activations and RMSNorm. The fundamental attention mechanism follows:
+MedLM1's core generative model is built on the **Qwen3 decoder-only Transformer architecture** featuring SwiGLU activations and RMSNorm. The fundamental attention mechanism follows:
 
 $$\text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}} + M\right)V$$
 
@@ -199,7 +199,7 @@ flowchart TD
 
 ### LoRA / QLoRA Fine-Tuning
 
-Full fine-tuning of multi-billion parameter models requires excessive VRAM. MedLMP-2 uses **Low-Rank Adaptation (LoRA)** which freezes the base weights $W_0 \in \mathbb{R}^{d \times k}$ and injects trainable rank decomposition matrices:
+Full fine-tuning of multi-billion parameter models requires excessive VRAM. MedLM1 uses **Low-Rank Adaptation (LoRA)** which freezes the base weights $W_0 \in \mathbb{R}^{d \times k}$ and injects trainable rank decomposition matrices:
 
 $$W = W_0 + \Delta W = W_0 + \frac{\alpha}{r}(B \cdot A), \quad B \in \mathbb{R}^{d \times r},\ A \in \mathbb{R}^{r \times k},\ r \ll \min(d, k)$$
 
@@ -237,11 +237,11 @@ flowchart LR
 
 ---
 
-## 🔄 MedLMP-1 → MedLMP-2 Evolution
+## 🔄 MedLMP-1 → MedLM1 Evolution
 
-MedLMP-2 **preserves and extends** validated MedLMP-1 assets rather than rebuilding infrastructure:
+MedLM1 **preserves and extends** validated MedLMP-1 assets rather than rebuilding infrastructure:
 
-| Component | MedLMP-1 Implementation | MedLMP-2 Strategy |
+| Component | MedLMP-1 Implementation | MedLM1 Strategy |
 |-----------|------------------------|-------------------|
 | **User Interface** | React + TypeScript SPA | **RETAIN & EXTEND** — Add evidential citation panel, confidence scores, KG visualizer |
 | **Backend Gateway** | FastAPI Async Server | **RETAIN & EXTEND** — Integrate query orchestrator, SSE streaming, tool routing |
@@ -355,7 +355,7 @@ flowchart LR
 
 ## 📋 Response Schema Contract
 
-All MedLMP-2 responses conform to a **Pydantic-validated JSON contract** for backend predictability:
+All MedLM1 responses conform to a **Pydantic-validated JSON contract** for backend predictability:
 
 ```json
 {
@@ -421,10 +421,10 @@ flowchart LR
 
 ## 🛡️ Clinical Safety & Governance
 
-MedLMP-2 adheres to **12 mandatory clinical governance rules**:
+MedLM1 adheres to **12 mandatory clinical governance rules**:
 
 > [!WARNING]
-> MedLMP-2 is an academic research prototype. It is **NOT** an unsupervised diagnostic medical device.
+> MedLM1 is an academic research prototype. It is **NOT** an unsupervised diagnostic medical device.
 
 | # | Rule | Description |
 |---|------|-------------|
@@ -446,7 +446,7 @@ MedLMP-2 adheres to **12 mandatory clinical governance rules**:
 ## 📁 Repository Architecture
 
 ```
-MedLMP-2/
+MedLM1/
 ├── notebooks/                  # Sequential experimental notebooks (01 to 11)
 │   ├── 01_llm_fundamentals.ipynb
 │   ├── 02_attention_mechanism.ipynb
@@ -486,7 +486,7 @@ MedLMP-2/
 
 ## 💻 Environment Setup
 
-MedLMP-2 uses a **dual-environment strategy**:
+MedLM1 uses a **dual-environment strategy**:
 
 | Tier | Hardware | Responsibilities |
 |------|----------|-----------------|
@@ -542,10 +542,10 @@ pip install sentence-transformers qdrant-client
 | Mean input tokens | 10.4 |
 | Mean generated tokens | 60.0 |
 | Model | `sshleifer/tiny-gpt2` (demo) |
-| MedLMP-2 candidate | `Qwen3-4B-Instruct-2507` |
+| MedLM1 candidate | `Qwen3-4B-Instruct-2507` |
 
 > [!NOTE]
-> Tiny Shakespeare and Tiny GPT-2 are used **only** to learn language-model mechanics. They do not establish medical capability. The MedLMP-2 candidate will be evaluated separately on held-out, appropriately licensed medical benchmarks.
+> Tiny Shakespeare and Tiny GPT-2 are used **only** to learn language-model mechanics. They do not establish medical capability. The MedLM1 candidate will be evaluated separately on held-out, appropriately licensed medical benchmarks.
 
 ### Key Deliverables
 - 📓 [Day 1 Notebook](Day-1/MedLM1_llm_foundations.ipynb) — Full foundations notebook
@@ -594,8 +594,8 @@ The primary model candidate ([Qwen3-4B-Instruct-2507](https://huggingface.co/Qwe
 
 <div align="center">
 
-**MedLMP-2** — *Engineered for Consumer Edge Clinical Intelligence*
+**MedLM1** — *Engineered for Consumer Edge Clinical Intelligence*
 
-Master Plan Specification v2.4.0 · © 2026 Shounak Shelke
+© 2026 Shounak Shelke
 
 </div>
