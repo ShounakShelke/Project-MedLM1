@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-03",
+  "runtime": "Google Colab",
+  "hardware": "Tesla T4",
+  "dataset": "Tiny Shakespeare",
+  "dataset_downloaded_fully": true,
+  "tokenizer": "gpt2",
+  "demo_model": "sshleifer/tiny-gpt2",
+  "medlmp2_candidate": "Qwen3-4B-Instruct-2507",
+  "project_context_known_before_day1": [
+    "MedLMP-1 has a React + TypeScript frontend and FastAPI backend.",
+    "Existing modules include XGBoost, Random Forest, SVM, OCR, and an SQLite safety engine.",
+    "MedLMP-2 is planned to combine a compact LLM, RAG, knowledge graph, orchestration, and independent safety checks."
+  ],
+  "actual_observations": {
+    "tokenisation_observation": "What did you notice about token splitting?",
+    "token_count_observation": "",
+    "next_token_observation": "",
+    "model_configuration_observation": "",
+    "generation_quality_observation": "",
+    "latency_observation": "",
+    "base_vs_instruct_observation": "Not experimentally compared in this notebook unless you run the optional Qwen comparison."
+  },
+  "answers_to_reflection_questions": {
+    "what_is_a_token": "",
+    "why_tokens_differ_from_words": "",
+    "why_context_length_matters": "",
+    "why_tiny_shakespeare_is_not_medical_training_data": "",
+    "why_rag_is_needed_for_medical_evidence": ""
+  },
+  "issues_encountered": [],
+  "decisions_for_day2": [
+    "Continue to attention and Transformer internals.",
+    "Keep the model candidate fixed unless a reproducible technical issue requires a change."
+  ],
+  "limitations": [
+    "Tiny Shakespeare is a language-mechanics dataset, not a medical corpus.",
+    "Tiny GPT-2 is a demonstration checkpoint, not the MedLMP-2 foundation model.",
+    "A small prompt set is not a validated medical benchmark."
+  ],
+  "dataset_source": "https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt",
+  "baseline_summary": {
+    "number_of_prompts": 5,
+    "mean_latency_seconds": 0.17338000000000003,
+    "mean_input_tokens": 10.4,
+    "mean_generated_tokens": 60.0,
+    "csv_file": "/content/MedLMP2_Day1/outputs/tiny_gpt2_baseline.csv"
+  }
+}
