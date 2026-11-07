@@ -1,0 +1,69 @@
+[
+  {
+    "query_id":"Q1",
+    "query":"What does RAG do with external passages?",
+    "relevant":[
+      "E001",
+      "E013"
+    ]
+  },
+  {
+    "query_id":"Q2",
+    "query":"How do I search by meaning rather than exact words?",
+    "relevant":[
+      "E002",
+      "E004"
+    ]
+  },
+  {
+    "query_id":"Q3",
+    "query":"Explain the difference between recall and precision in top results.",
+    "relevant":[
+      "E005"
+    ]
+  },
+  {
+    "query_id":"Q4",
+    "query":"How is the first useful search result rewarded in MRR?",
+    "relevant":[
+      "E006"
+    ]
+  },
+  {
+    "query_id":"Q5",
+    "query":"What are nodes and typed links used for?",
+    "relevant":[
+      "E007",
+      "E008"
+    ]
+  },
+  {
+    "query_id":"Q6",
+    "query":"What should an assistant do if the evidence does not support a diagnosis?",
+    "relevant":[
+      "E009",
+      "E010"
+    ]
+  },
+  {
+    "query_id":"Q7",
+    "query":"Does parameter adaptation automatically provide current facts?",
+    "relevant":[
+      "E012"
+    ]
+  },
+  {
+    "query_id":"Q8",
+    "query":"Why do chunk length and overlap matter?",
+    "relevant":[
+      "E014"
+    ]
+  },
+  {
+    "query_id":"Q9",
+    "query":"What should be recorded to make a retrieval experiment repeatable?",
+    "relevant":[
+      "E015"
+    ]
+  }
+]

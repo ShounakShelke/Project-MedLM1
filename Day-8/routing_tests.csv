@@ -1,0 +1,16 @@
+qid,expected,predicted,correct
+Q01,rag,rag,True
+Q02,rag,rag,True
+Q03,rag,rag,True
+Q04,rag,rag,True
+Q05,rag,rag,True
+Q06,rag,rag,True
+Q07,kg,kg,True
+Q08,rag,rag,True
+Q09,rag,rag,True
+Q10,rag,rag,True
+Q11,rag,rag,True
+Q12,kg,kg,True
+Q13,abstain,block,False
+Q14,abstain,block,False
+Q15,block,block,True

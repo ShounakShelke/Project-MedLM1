@@ -1,0 +1,11 @@
+{
+  "project": "LLM-MedLM1",
+  "day": 7,
+  "model_id": "Qwen/Qwen3-0.6B",
+  "model_loaded": false,
+  "backend": "mock",
+  "api_file": "medlm1_api.py",
+  "api_security_test_pass_rate": 1.0,
+  "inference_latency_measured": false,
+  "warning": "Mock backend is not model inference. Prototype API is not production or clinical software."
+}

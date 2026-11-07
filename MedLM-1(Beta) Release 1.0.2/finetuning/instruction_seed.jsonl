@@ -1,0 +1,1 @@
+{"instruction": "Answer the question using only the supplied context. Cite source IDs. If evidence is insufficient, say so. Do not diagnose or prescribe.", "input": "Context: [SRC001] Example educational source text.\nQuestion: Summarise the provided context.", "output": "The context states that ... [SRC001]. The supplied information is insufficient for personal medical advice."}

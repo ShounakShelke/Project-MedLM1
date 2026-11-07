@@ -1,0 +1,13 @@
+qid,query,relevant,retrieved,missed
+Q01,What does RAG do with external passages?,"['D01', 'D02']","['D01', 'D03', 'D14', 'D15']",['D02']
+Q02,How can a system search by meaning instead of exact words?,"['D03', 'D05']","['D02', 'D04']","['D03', 'D05']"
+Q03,What does TF-IDF do when ranking text?,['D04'],"['D03', 'D04', 'D15']",[]
+Q04,Explain recall at k.,['D06'],['D06'],[]
+Q05,What fraction of the top results should be relevant for precision?,['D07'],"['D01', 'D06', 'D07', 'D08']",[]
+Q06,How is the first relevant search result reflected in MRR?,['D08'],"['D01', 'D02', 'D06', 'D07', 'D08']",[]
+Q07,What are the nodes and typed links in a graph?,"['D09', 'D10']","['D09', 'D10']",[]
+Q08,Which components does the orchestrator select and validate?,['D11'],"['D11', 'D15']",[]
+Q09,What should an assistant do when there is not enough evidence for a diagnosis?,"['D12', 'D13', 'D14']",['D12'],"['D13', 'D14']"
+Q10,Does fine tuning guarantee up to date facts?,['D15'],['D15'],[]
+Q11,What needs to be recorded for a repeatable retrieval evaluation?,['D16'],"['D01', 'D02', 'D04', 'D05', 'D16']",[]
+Q12,How does the KnowledgeGraph connect Entity and Relationship?,"['D09', 'D10']","['D09', 'D10', 'D15']",[]

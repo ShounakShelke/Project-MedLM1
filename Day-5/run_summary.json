@@ -1,0 +1,15 @@
+{
+  "project": "LLM-MedLM1",
+  "day": 5,
+  "seed": 42,
+  "corpus_chunks": 15,
+  "benchmark_queries": 9,
+  "dense_available": true,
+  "dense_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "retrievers_evaluated": [
+    "Dense",
+    "Hybrid RRF",
+    "TF-IDF"
+  ],
+  "warning": "Synthetic educational benchmark only; not clinical validation."
+}

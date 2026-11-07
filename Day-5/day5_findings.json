@@ -1,0 +1,46 @@
+{
+  "corpus_chunks": 15,
+  "benchmark_queries": 9,
+  "dense_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "retrieval_metrics": {
+    "tfidf": {
+      "recall_at_5": 0.944,
+      "precision_at_5": 0.267,
+      "mrr": 0.87
+    },
+    "dense": {
+      "recall_at_5": 0.889,
+      "precision_at_5": 0.267,
+      "mrr": 0.75
+    },
+    "hybrid_rrf": {
+      "recall_at_5": 0.944,
+      "precision_at_5": 0.267,
+      "mrr": 0.856
+    }
+  },
+  "kg_nodes": 13,
+  "kg_edges": 10,
+  "top_k_sensitivity": [
+    {
+      "k": 1,
+      "recall": 0.556,
+      "precision": 0.778,
+      "mrr": 0.778
+    },
+    {
+      "k": 3,
+      "recall": 0.833,
+      "precision": 0.407,
+      "mrr": 0.833
+    },
+    {
+      "k": 5,
+      "recall": 0.944,
+      "precision": 0.267,
+      "mrr": 0.856
+    }
+  ],
+  "abstention_tested": true,
+  "day6_direction": "Orchestration, Tool Routing & Safety Gateway"
+}

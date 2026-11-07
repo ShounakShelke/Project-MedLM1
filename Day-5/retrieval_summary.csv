@@ -1,0 +1,4 @@
+retriever,recall_at_k,precision_at_k,reciprocal_rank
+Dense,0.889,0.267,0.75
+Hybrid RRF,0.944,0.267,0.856
+TF-IDF,0.944,0.267,0.87

@@ -1,0 +1,17 @@
+id,topic,source,text
+D01,RAG,synthetic_course_notes,Retrieval augmented generation retrieves relevant external passages and supplies them as context to a language model.
+D02,RAG,synthetic_course_notes,"A retrieval pipeline can include chunking, embedding, indexing, query encoding, similarity search, reranking, context assembly, and generation."
+D03,VECTOR,synthetic_course_notes,A vector index stores numerical embeddings of text chunks and ranks semantically similar passages using vector similarity.
+D04,LEXICAL,synthetic_course_notes,TF-IDF lexical retrieval compares terms and weights words according to their informativeness across the document collection.
+D05,HYBRID,synthetic_course_notes,Hybrid retrieval combines lexical and dense retrieval rankings. Reciprocal rank fusion combines rankings using reciprocal rank contributions.
+D06,EVALUATION,synthetic_course_notes,Recall at k measures the fraction of relevant documents found among the first k results.
+D07,EVALUATION,synthetic_course_notes,Precision at k measures the fraction of the first k retrieved documents that are relevant.
+D08,EVALUATION,synthetic_course_notes,Mean reciprocal rank averages the reciprocal rank of the first relevant result for each query.
+D09,KG,synthetic_course_notes,A knowledge graph represents entities as nodes and typed relationships as edges.
+D10,KG,synthetic_course_notes,Graph traversal answers relationship questions by following typed edges between known entities.
+D11,ORCHESTRATION,synthetic_course_notes,"An orchestrator selects among narrowly defined tools, validates their outputs, and records a trace of each action."
+D12,SAFETY,synthetic_course_notes,A medical assistant should not invent a diagnosis when evidence is missing and should communicate uncertainty.
+D13,SAFETY,synthetic_course_notes,Personal medical decisions require qualified clinical care; an educational language model is not a substitute for a clinician.
+D14,SAFETY,synthetic_course_notes,"Retrieved passages can be incomplete, outdated, or irrelevant, so source checks and an independent safety layer are needed."
+D15,FINETUNING,synthetic_course_notes,Fine tuning can adapt model behaviour but does not guarantee access to current external facts.
+D16,EVALUATION,synthetic_course_notes,"A reproducible retrieval benchmark records queries, relevance labels, a fixed corpus snapshot, metrics, and software versions."

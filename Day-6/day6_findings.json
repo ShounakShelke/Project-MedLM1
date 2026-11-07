@@ -1,0 +1,18 @@
+{
+  "tool_registry": [
+    "rag_search",
+    "kg_lookup",
+    "symptom_model",
+    "prescription_ocr"
+  ],
+  "routing_test_count": 8,
+  "routing_accuracy": 1.0,
+  "postcheck_pass_rate": 1.0,
+  "blocked_requests": 2,
+  "abstained_requests": 1,
+  "successful_rag_calls": 1,
+  "successful_kg_calls": 1,
+  "mock_tool_calls": 2,
+  "audit_traces_exported": 7,
+  "day7_direction": "LLM Generation Integration & Schema Hardening"
+}

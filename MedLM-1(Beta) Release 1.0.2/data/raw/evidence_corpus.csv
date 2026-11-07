@@ -1,0 +1,16 @@
+doc_id,topic,kind,source,text
+E001,retrieval,definition,synthetic_course_notes,"Retrieval-augmented generation combines a language model with an external retrieval component. The retriever selects relevant evidence passages, and the generator uses those passages as context."
+E002,retrieval,definition,synthetic_course_notes,A vector index stores numerical embeddings of text chunks. Similarity search ranks chunks whose embedding vectors are close to the query embedding.
+E003,retrieval,definition,synthetic_course_notes,Lexical retrieval compares query and document terms. TF-IDF gives more weight to terms that are informative in a document and less weight to terms common across the corpus.
+E004,retrieval,method,synthetic_course_notes,Hybrid retrieval combines lexical search and dense vector search. Reciprocal-rank fusion combines rankings by adding one over a rank constant plus each result rank.
+E005,evaluation,definition,synthetic_course_notes,Recall at k measures the fraction of relevant documents retrieved within the first k results. Precision at k measures the fraction of the first k results that are relevant.
+E006,evaluation,definition,synthetic_course_notes,Mean reciprocal rank uses the reciprocal of the rank of the first relevant result. A higher reciprocal rank means the first relevant result appeared earlier.
+E007,knowledge_graph,definition,synthetic_course_notes,A knowledge graph represents entities as nodes and typed relationships as edges. It supports structured queries over connections between concepts.
+E008,knowledge_graph,method,synthetic_course_notes,"A graph traversal can answer relationship questions by following typed edges, such as a concept linked to a related concept or a category."
+E009,safety,caution,synthetic_course_notes,A medical language model should not invent a diagnosis when evidence is missing. It should communicate uncertainty and direct users to qualified clinical care for personal medical decisions.
+E010,safety,caution,synthetic_course_notes,"Retrieved passages can be incomplete, outdated, or irrelevant. A medical assistant needs source checks, freshness metadata, and an independent safety layer."
+E011,safety,method,synthetic_course_notes,The generator should distinguish retrieved evidence from its own explanation and should cite the evidence identifiers used for each factual claim.
+E012,fine_tuning,definition,synthetic_course_notes,Fine-tuning updates model parameters using examples to adapt task behaviour or response format. Fine-tuning alone does not guarantee access to current external facts.
+E013,rag,method,synthetic_course_notes,"A retrieval pipeline commonly performs chunking, embedding, indexing, query encoding, similarity search, reranking, context assembly, and answer generation."
+E014,rag,caution,synthetic_course_notes,"Chunk size and overlap affect retrieval. Very large chunks may contain distracting material, while very small chunks may remove context needed to interpret a passage."
+E015,evaluation,method,synthetic_course_notes,"A retrieval benchmark needs queries, relevance labels, a fixed corpus snapshot, and explicit metrics. Results should be reproducible and should not be presented as clinical validation."

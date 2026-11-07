@@ -1,0 +1,22 @@
+{
+  "project": "LLM-MedLM1",
+  "created_utc": "2026-11-07T18:06:06.542381+00:00",
+  "project_root": "/Users/shounak17/Documents/Apps/VS Code/Projects/Project-LLM-MedLM1/MedLM-1(Beta) Release 1.0.2",
+  "data_files": 3,
+  "extracted_documents": 3,
+  "chunks": 6,
+  "vector_index": {
+    "documents": 6,
+    "created": true,
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "collection": "llm_medlm1_medical_kb",
+    "vector_dimension": 384
+  },
+  "graph_nodes": 593,
+  "graph_edges": 6611,
+  "base_model_candidate": "Qwen/Qwen3-4B-Instruct-2507",
+  "fine_tuning": "disabled_by_default; curated reviewed instruction data required",
+  "api_scaffold": "/Users/shounak17/Documents/Apps/VS Code/Projects/Project-LLM-MedLM1/MedLM-1(Beta) Release 1.0.2/application/main.py",
+  "react_scaffold": "/Users/shounak17/Documents/Apps/VS Code/Projects/Project-LLM-MedLM1/MedLM-1(Beta) Release 1.0.2/application/App.tsx",
+  "clinical_validation": "not_performed"
+}

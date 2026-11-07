@@ -1,0 +1,14 @@
+{
+  "project": "LLM-MedLM1",
+  "day": 6,
+  "tool_registry": [
+    "rag_search",
+    "kg_lookup",
+    "symptom_model",
+    "prescription_ocr"
+  ],
+  "routing_test_count": 8,
+  "routing_accuracy": 1.0,
+  "postcheck_pass_rate": 1.0,
+  "warning": "Synthetic routing benchmark and mock clinical adapters; not clinical validation."
+}

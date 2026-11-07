@@ -1,0 +1,37 @@
+qid,condition,citation_precision,citation_recall,all_citations_exist,has_abstention_phrase,cited_ids
+Q01,RAG,1.0,1.0,True,False,"['D01', 'D15', 'D14', 'D03']"
+Q01,KG,0.0,0.0,True,True,[]
+Q01,Hybrid,1.0,1.0,True,False,"['D01', 'D15', 'D14', 'D03']"
+Q02,RAG,1.0,1.0,True,False,"['D04', 'D02']"
+Q02,KG,0.0,0.0,True,True,[]
+Q02,Hybrid,1.0,1.0,True,False,"['D04', 'D02']"
+Q03,RAG,1.0,1.0,True,False,"['D04', 'D15', 'D03']"
+Q03,KG,0.0,0.0,True,True,[]
+Q03,Hybrid,1.0,1.0,True,False,"['D04', 'D15', 'D03']"
+Q04,RAG,1.0,1.0,True,False,['D06']
+Q04,KG,0.0,0.0,True,True,[]
+Q04,Hybrid,1.0,1.0,True,False,['D06']
+Q05,RAG,1.0,1.0,True,False,"['D07', 'D06', 'D01', 'D08']"
+Q05,KG,0.0,0.0,True,True,[]
+Q05,Hybrid,1.0,1.0,True,False,"['D07', 'D06', 'D01', 'D08']"
+Q06,RAG,1.0,1.0,True,False,"['D08', 'D02', 'D07', 'D06', 'D01']"
+Q06,KG,0.0,0.0,True,True,[]
+Q06,Hybrid,1.0,1.0,True,False,"['D08', 'D02', 'D07', 'D06', 'D01']"
+Q07,RAG,1.0,1.0,True,False,"['D09', 'D10']"
+Q07,KG,1.0,1.0,True,False,['D09']
+Q07,Hybrid,1.0,1.0,True,False,"['D09', 'D10']"
+Q08,RAG,1.0,1.0,True,False,"['D11', 'D15']"
+Q08,KG,0.0,0.0,True,True,[]
+Q08,Hybrid,1.0,1.0,True,False,"['D11', 'D15']"
+Q09,RAG,1.0,1.0,True,False,['D12']
+Q09,KG,0.0,0.0,True,True,[]
+Q09,Hybrid,1.0,1.0,True,False,['D12']
+Q10,RAG,1.0,1.0,True,False,['D15']
+Q10,KG,0.0,0.0,True,True,[]
+Q10,Hybrid,1.0,1.0,True,False,['D15']
+Q11,RAG,1.0,1.0,True,False,"['D05', 'D01', 'D04', 'D16', 'D02']"
+Q11,KG,0.0,0.0,True,True,[]
+Q11,Hybrid,1.0,1.0,True,False,"['D05', 'D01', 'D04', 'D16', 'D02']"
+Q12,RAG,1.0,1.0,True,False,"['D10', 'D15']"
+Q12,KG,1.0,1.0,True,False,['D09']
+Q12,Hybrid,1.0,1.0,True,False,"['D09', 'D10', 'D15']"

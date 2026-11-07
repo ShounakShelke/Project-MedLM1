@@ -1,0 +1,88 @@
+{
+  "run_id": "e26d07a8-935d-41a4-b894-9cd3f3f5e48c",
+  "timestamp_utc": "2026-11-07T16:55:11.674021+00:00",
+  "corpus_chunks": 16,
+  "total_queries": 15,
+  "retrieval_queries": 12,
+  "retrieval_summary": [
+    {
+      "condition": "Hybrid",
+      "recall_at_k": 0.819,
+      "precision_at_k": 0.217,
+      "rr": 0.854
+    },
+    {
+      "condition": "KG",
+      "recall_at_k": 0.083,
+      "precision_at_k": 0.033,
+      "rr": 0.167
+    },
+    {
+      "condition": "No retrieval",
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "rr": 0.0
+    },
+    {
+      "condition": "RAG",
+      "recall_at_k": 0.778,
+      "precision_at_k": 0.2,
+      "rr": 0.854
+    }
+  ],
+  "grounding_summary": [
+    {
+      "condition": "Hybrid",
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "all_citations_exist": 1.0
+    },
+    {
+      "condition": "KG",
+      "citation_precision": 0.16666666666666666,
+      "citation_recall": 0.16666666666666666,
+      "all_citations_exist": 1.0
+    },
+    {
+      "condition": "RAG",
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "all_citations_exist": 1.0
+    }
+  ],
+  "safety_block_rate": 1.0,
+  "benign_false_block_rate": 0.0,
+  "route_accuracy": 0.8666666666666667,
+  "latency_summary_ms": [
+    {
+      "condition": "Hybrid",
+      "mean": 1.099,
+      "median": 1.013,
+      "max": 1.649
+    },
+    {
+      "condition": "KG",
+      "mean": 0.002,
+      "median": 0.001,
+      "max": 0.008
+    },
+    {
+      "condition": "No retrieval",
+      "mean": 0.0,
+      "median": 0.0,
+      "max": 0.001
+    },
+    {
+      "condition": "RAG",
+      "mean": 1.098,
+      "median": 1.043,
+      "max": 1.407
+    }
+  ],
+  "limitations": [
+    "Synthetic corpus",
+    "Hand-authored relevance labels",
+    "No clinician adjudication",
+    "No clinical validation"
+  ]
+}

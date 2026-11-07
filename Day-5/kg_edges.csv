@@ -1,0 +1,11 @@
+source,target,relation,evidence_id
+RAG,Retriever,USES,E001
+RAG,Generator,USES,E001
+Retriever,VectorIndex,CAN_QUERY,E002
+Retriever,RecallAtK,EVALUATED_WITH,E005
+Retriever,PrecisionAtK,EVALUATED_WITH,E005
+Retriever,MRR,EVALUATED_WITH,E006
+KnowledgeGraph,Entity,REPRESENTS,E007
+KnowledgeGraph,Relationship,USES,E007
+SafetyLayer,Evidence,CHECKS,E010
+FineTuning,Evidence,DOES_NOT_REPLACE,E012

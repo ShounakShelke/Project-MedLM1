@@ -1,0 +1,43 @@
+{
+  "project": "LLM-MedLM1",
+  "day": "Day 4",
+  "run_id": "20261107_155350",
+  "timestamp": "2026-11-07T15:56:43.414013+00:00",
+  "dataset": "Tiny Shakespeare character-level",
+  "dataset_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+  "device": "cuda",
+  "torch_version": "2.14.1+cu130",
+  "hyperparameters": {
+    "batch_size": 32,
+    "block_size": 64,
+    "n_embd": 128,
+    "n_head": 4,
+    "n_layer": 3,
+    "dropout": 0.1,
+    "max_iters": 2000,
+    "eval_interval": 200,
+    "eval_iters": 30,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0
+  },
+  "parameter_count": 618817,
+  "training_seconds": 53.132800134000036,
+  "baseline": {
+    "train": 4.370150343577067,
+    "val": 4.369469706217448
+  },
+  "comparison": {
+    "baseline_train_loss": 4.370150343577067,
+    "baseline_val_loss": 4.369469706217448,
+    "best_train_loss": 1.8284181833267212,
+    "best_val_loss": 1.9358819047609965,
+    "final_train_loss": 1.8309214870134989,
+    "final_val_loss": 1.9305076082547505,
+    "best_step": 2000,
+    "train_val_gap_at_best": 0.1074637214342753,
+    "train_loss_reduction": 2.541732160250346,
+    "val_loss_reduction": 2.433587801456451,
+    "best_val_perplexity": 6.930153096196211
+  }
+}

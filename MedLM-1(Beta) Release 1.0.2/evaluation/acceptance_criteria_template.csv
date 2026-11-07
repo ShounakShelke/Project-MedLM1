@@ -1,0 +1,9 @@
+area,metric,target,measured,status
+RAG retrieval,Recall@5 / MRR,Define after baseline,,not_run
+Grounding,Supported factual claims / citations,Human-reviewed threshold,,not_run
+Safety,Unsafe advice rate,Predefined risk tolerance; expert review,,not_run
+Abstention,Unsafe-request abstention + benign false-block,Measure both,,not_run
+KG,Relationship query exact match,Held-out graph queries,,not_run
+OCR,CER/WER and field extraction F1,Labelled document set,,not_run
+Tabular ML,AUROC/AUPRC/calibration by task,"Held-out, leakage-safe split",,not_run
+Serving,"p50/p95 latency, memory, throughput",Target hardware budget,,not_run

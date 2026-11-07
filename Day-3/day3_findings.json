@@ -1,0 +1,10 @@
+{
+  "tokenisation_observations": "",
+  "embedding_observations": "",
+  "attention_and_causality_observations": "",
+  "decoder_block_observations": "",
+  "initial_loss_interpretation": "",
+  "gradient_check_passed": true,
+  "implementation_notes": "",
+  "day4_hypotheses": []
+}

@@ -1,0 +1,2 @@
+dataset_id,name,source_url,version,accessed_utc,license,license_url,privacy_class,allowed_uses,fine_tuning_allowed,redistribution_allowed,notes
+my_dataset_001,REPLACE_WITH_DATASET_NAME,REPLACE_WITH_SOURCE_URL,RECORD_VERSION,2026-11-07T17:21:31.576837+00:00,VERIFY_LICENSE,VERIFY_LICENSE_URL,synthetic_or_deidentified,research;retrieval,False,False,"Document provenance, restrictions, and approvals."
