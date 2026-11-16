@@ -1,0 +1,31 @@
+{
+  "project": "LLM-MedLM1",
+  "release": "MedLM-1 Release 1.0.4",
+  "created_utc": "2026-11-16T09:45:00+00:00",
+  "project_root": "/Users/shounak17/Documents/Projects/Project-LLM-MedLM1/MedLM-1 Release 1.0.4",
+  "clinical_persona": "Clinical Decision Support System (CDSS) for Physicians",
+  "data_files": 3,
+  "extracted_documents": 3,
+  "chunks": 6,
+  "vector_index": {
+    "documents": 6,
+    "created": true,
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "collection": "llm_medlm1_medical_kb",
+    "vector_dimension": 384
+  },
+  "graph_nodes": 593,
+  "graph_edges": 6611,
+  "gemini_model": "gemini-2.5-flash",
+  "gemini_api_key_configured": true,
+  "multimodal_ocr_active": true,
+  "google_search_grounding": true,
+  "pointwise_retrieval": true,
+  "template_free_synthesis": true,
+  "api_scaffold": "/Users/shounak17/Documents/Projects/Project-LLM-MedLM1/MedLM-1 Release 1.0.4/application/main.py",
+  "results_folder": "/Users/shounak17/Documents/Projects/Project-LLM-MedLM1/MedLM-1 Release 1.0.4/results",
+  "results_images_count": 7,
+  "standalone_gguf": "/Users/shounak17/Documents/Projects/Project-LLM-MedLM1/MedLM-1 Release 1.0.4/models/MedLM-1-Release-v1.0.4-Q8_0.gguf",
+  "standalone_gguf_size_bytes": 530960576,
+  "ollama_modelfile": "/Users/shounak17/Documents/Projects/Project-LLM-MedLM1/MedLM-1 Release 1.0.4/models/Modelfile"
+}

@@ -93,13 +93,28 @@ The following test suites are built into the UI and the `/v1/presets` API:
 
 ---
 
-## 6. How to Run the Assistant
+## 6. How to Run the Assistant & Single GGUF Model
 
-### Option 1: Turnkey One-Click Script (Recommended)
+### Option 1: Standalone Single File on Mobile Phone (Android & iOS)
+The single standalone model file is located at:  
+📁 [**`models/MedLM-1-Beta-v1.0.2-Q8_0.gguf`**](file:///Users/shounak17/Documents/Apps/VS%20Code/Projects/Project-LLM-MedLM1/MedLM-1(Beta)%20Release%201.0.2/models/MedLM-1-Beta-v1.0.2-Q8_0.gguf) (506 MB)
+
+- **On Android Phone (Google AI Edge Gallery / PocketPal AI / ChatterUI):**
+  1. Transfer `MedLM-1-Beta-v1.0.2-Q8_0.gguf` to your phone's storage.
+  2. In **Google AI Edge Gallery** or **PocketPal AI**, select **Load Local Model** $\rightarrow$ choose `MedLM-1-Beta-v1.0.2-Q8_0.gguf`.
+  3. Chat 100% offline with zero internet access and fast mobile token generation (<800 MB RAM usage).
+
+### Option 2: Run with Ollama on Desktop / Laptop
+Run the pre-configured Modelfile:
+```bash
+cd "MedLM-1(Beta) Release 1.0.2/models"
+ollama create medlm-1 -f Modelfile
+ollama run medlm-1
+```
+
+### Option 3: Turnkey One-Click ChatGPT Web UI (Recommended)
 Run the startup script in terminal:
 ```bash
-./run_frontend.sh
-# or from root:
 ./"MedLM-1(Beta) Release 1.0.2/run_frontend.sh"
 ```
 Then open:
@@ -117,6 +132,12 @@ cd "MedLM-1(Beta) Release 1.0.2/application/frontend"
 npm install
 npm run dev
 ```
+
+### Option 4: Deploy 100% Free Gradio App on Hugging Face Spaces
+The turnkey package is prepared in [**`huggingface_space/`**](file:///Users/shounak17/Documents/Apps/VS%20Code/Projects/Project-LLM-MedLM1/MedLM-1(Beta)%20Release%201.0.2/huggingface_space/):
+1. Create a free Space on [Hugging Face](https://huggingface.co/new-space) with **Gradio SDK** (Free 2 vCPU · 16 GB RAM).
+2. Copy `huggingface_space/app.py`, `requirements.txt`, `README.md`, and `knowledge_base/` into the Space repository.
+3. Push to deploy your live online assistant free forever!
 
 ---
 
